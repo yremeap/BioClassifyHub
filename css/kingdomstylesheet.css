@@ -1,0 +1,342 @@
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.heading {
+    overflow: hidden;
+    background-color: white;
+}
+
+.heading a {
+    float: left;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.head a:hover {
+    background-color: #ddd;
+    color: grey;
+}
+
+.backbutton {
+    background: url("../images/imagesprite.png") no-repeat -460px -75px;
+	width: 29px;
+	height: 29px;
+    position: absolute;
+    top: 10px;
+    left: 1230px;
+}
+
+.backbutton:hover {
+    background-color: none;
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    text-align: center;
+}
+
+p {
+    font-family: "Inter", sans-serif;
+}
+
+.geninfo {
+    font-style: italic;
+    text-align: center;
+    padding: 5px;
+}
+
+.kingdomvid {
+    position: absolute;
+    left: 300px;
+}
+
+.archaebacteria {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 700px;
+    right: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.archaebacteriaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.archaebacteriainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.archaebacteriafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.archaebacteriaimg {
+    position: relative;
+    width: 500px;
+    top: 570px;
+    left: 100px;
+    padding: 20px;
+}
+
+.eubacteria {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 1100px;
+    left: 40px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.eubacteriaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.eubacteriainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.eubacteriafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.eubacteriaimg {
+    position: relative;
+    width: 500px;
+    top: 950px;
+    left: 130px;
+    padding: 20px;
+}
+
+.protista {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 1450px;
+    right: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.protistaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.protistainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.protistafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.protistaimg {
+    position: absolute;
+    width: 450px;
+    top: 1500px;
+    left: 80px;
+    padding: 20px;
+}
+
+.fungi {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 1850px;
+    left: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.fungiheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.fungiinfo {
+    text-align: justify;
+    color: grey;
+}
+
+.fungifunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.fungiimg {
+    position: absolute;
+    width: 500px;
+    top: 1900px;
+    right: 55px;
+    padding: 20px;
+}
+
+.plantae {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 2250px;
+    right: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.plantaeheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.plantaeinfo {
+    text-align: justify;
+    color: grey;
+}
+
+.plantaefunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.plantaeimg {
+    position: absolute;
+    width: 500px;
+    top: 2350px;
+    left: 50px;
+    padding: 20px;
+}
+
+.animalia {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 2750px;
+    left: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.animaliaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.animaliainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.animaliafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.animaliaimg {
+    position: absolute;
+    width: 300px;
+    top: 2750px;
+    right: 100px;
+    padding: 20px;
+}
+
+.highlight {
+    color: black;
+    font-weight: bold;
+}
+
+.highlight1 {
+    color: black;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 40px 20px;
+    position: absolute;
+    bottom: -2900px;
+    width: 100%;
+}
+
+.webpagename {
+    font-family: Verdana, Tahoma, sans-serif;
+    font-size: 40px;
+    color: white;
+}
+
+.facebook {
+	background: url("../images/imagesprite.png") no-repeat -64px -5px;
+	width: 52px;
+	height: 53px;
+    display: inline-block;
+}
+
+.facebook:hover {
+    background: url("../images/imagesprite.png") no-repeat -64px -61px;
+	width: 52px;
+	height: 53px;
+}
+
+.instagram {
+    background: url("../images/imagesprite.png") no-repeat -119px -5px;
+	width: 53px;
+	height: 53px;
+    display: inline-block;
+}
+
+.instagram:hover {
+    background: url("../images/imagesprite.png") no-repeat -119px -61px;
+	width: 53px;
+	height: 53px;
+}
+
+.twitter {
+    background: url("../images/imagesprite.png") no-repeat -7px -5px;
+	width: 53px;
+	height: 53px;
+    display: inline-block;
+}
+
+.twitter:hover {
+    background: url("../images/imagesprite.png") no-repeat -8px -61px;
+	width: 52px;
+	height: 53px;
+}

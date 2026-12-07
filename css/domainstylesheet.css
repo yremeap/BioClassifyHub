@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.heading {
+    overflow: hidden;
+    background-color: white;
+}
+
+.heading a {
+    float: left;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.head a:hover {
+    background-color: #ddd;
+    color: grey;
+}
+
+.backbutton {
+    background: url("../images/imagesprite.png") no-repeat -460px -75px;
+	width: 29px;
+	height: 29px;
+    position: absolute;
+    top: 10px;
+    left: 1230px;
+}
+
+.backbutton:hover {
+    background-color: none;
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    position: relative;
+    text-align: center;
+}
+
+h4 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+ 
+p {
+    font-family: "Inter", sans-serif;
+}
+
+.geninfo {
+    font-style: italic;
+    text-align: center;
+    padding: 5px;
+    position: relative;
+    top: -20px;
+}
+
+.domainvid {
+    position: absolute;
+    top: 230px;
+    left: 325px;
+}
+
+.bacteria {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 700px;
+    right: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.bacteriaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.bacteriainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.bacteriafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.bacteriaimg {
+    position: relative;
+    width: 500px;
+    top: 450px;
+    left: 100px;
+    padding: 20px;
+}
+
+.archaea {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 1200px;
+    left: 40px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.archaeaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.archaeainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.archaeafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.archaeaimg {
+    position: relative;
+    width: 500px;
+    top: 1000px;
+    left: 100px;
+    padding: 20px;
+}
+
+.eukarya {
+    width: 500px;
+    padding: 20px;
+    max-width: 400px;
+    position: absolute;
+    max-width: 600px;
+    top: 1700px;
+    right: 0px;
+    padding-bottom: 100px;
+    display: inline-block;
+}
+
+.eukaryaheader {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.eukaryainfo {
+    text-align: justify;
+    color: grey;
+}
+
+.eukaryafunfact {
+    font-style: italic;
+    color: grey;
+}
+
+.eukaryaimg {
+    position: absolute;
+    width: 500px;
+    top: 1700px;
+    left: 100px;
+    padding: 20px;
+}
+
+.highlight {
+    color: black;
+    font-weight: bold;
+}
+
+.highlight1 {
+    color: black;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    padding: 40px 20px;
+    position: absolute;
+    bottom: -2000px;
+    width: 100%;
+}
+
+.webpagename {
+    font-family: Verdana, Tahoma, sans-serif;
+    font-size: 40px;
+    color: white;
+}
+
+.facebook {
+	background: url("../images/imagesprite.png") no-repeat -64px -5px;
+	width: 52px;
+	height: 53px;
+    display: inline-block;
+}
+
+.facebook:hover {
+    background: url("../images/imagesprite.png") no-repeat -64px -61px;
+	width: 52px;
+	height: 53px;
+}
+
+.instagram {
+    background: url("../images/imagesprite.png") no-repeat -119px -5px;
+	width: 53px;
+	height: 53px;
+    display: inline-block;
+}
+
+.instagram:hover {
+    background: url("../images/imagesprite.png") no-repeat -119px -61px;
+	width: 53px;
+	height: 53px;
+}
+
+.twitter {
+    background: url("../images/imagesprite.png") no-repeat -7px -5px;
+	width: 53px;
+	height: 53px;
+    display: inline-block;
+}
+
+.twitter:hover {
+    background: url("../images/imagesprite.png") no-repeat -8px -61px;
+	width: 52px;
+	height: 53px;
+}
